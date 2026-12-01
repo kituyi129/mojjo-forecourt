@@ -1,5 +1,5 @@
 Django 6:
-main Django projects start from jango video 6 ->
+main Django projects start from django video 6 ->
 
 core-model-admin-views-urls
 
