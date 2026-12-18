@@ -1,3 +1,6 @@
+POINTS TO NOTE:
+incase you need to comment a block of code use cntrl + /
+
 Django 6:
 main Django projects start from django video 6 ->
 
@@ -8,7 +11,7 @@ video 7: inclusion of html tags like index.html in Django.
 
 html, use {% Load static %}.done
 	learned inclusion of Django css
-	formatting features in html
+	formatting features in htmcntrl + /
 	the formatted features only affects frontend
 
 Django 8: Search and filter products in database
@@ -24,6 +27,26 @@ Django 9. Description worked
           copy url pattern: to project(core) and projects urls i.e. urlpatterns += static(settings.MEDIA_URL,             
           document_root=settings.MEDIA_ROOT)
 	  uploaded pictures od Django admin.
+
+Django models 1: models design complete
+Django models part 2: complete. registration of admin models to backend
+		    : admin.py registers your database models with Django's built-in admin site and customizes how that dashboard looks and behaves. It 		      turns your Python models into a ready-to-use web interface (usually at /admin/) where site administrators can create, read, update, 		      and delete records without writing custom views or forms.
+		    : designing models that included Product,Cart,vendor,category,cartitem,order, orderitem,payment,review from models.py
+
+		     created useradmin, vendoradmin,CartItemInline,CartAdmin,OrderItemInline,OrderAdmin,
+		      OrderItemAdmin,PaymentAdmin,ReviewAdmin from admin.py
+
+Django serializers: converts database model fields to json--done
+
+Django views part-1:
+
+
+How views.py Connects to Your Project
+
+1. models.py: Defines your database tables (Products, OrderItem).
+2. serializers.py: Converts those models into JSON (and validates incoming JSON).
+3. views.py: Uses the models and serializers to handle GET, POST, PUT, and DELETE requests.
+4. urls.py: Maps a URL path (like /api/products/) to a specific view function or class.
 	
 
 

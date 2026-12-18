@@ -1,10 +1,24 @@
-# petro; stations ecommerce market
-how much you have
-location
-brand
-products
-size
-purchase type -cintract, lease,one off
-contacts
-mode of pay
-reveipts
+## Petrol station e-commerce market
+Product SEARCH-   browse for products
+Category search, brand OF preference
+View station details-eg pictures,location,Social amenities and price
+View ownership details i.e Lease, DODO ,Dealer
+Contact admin-inquiries at a fee
+Site visit- facilitation fee charged
+Mode of pay - Payment details  
+Payment - Receipt        
+Agreement -pay paypal to sellers a/c
+Support - contact form
+Notification - product
+
+
+User - username, password, first name, last name, user types
+Vendor - User, registration details
+Product - vendor, name, categories, price,Description
+## Cart - User, Cart Items, quantity, cart total
+## Wishlist - User, Wishlist Items, quantity, cart total
+PRODUCT Details - User, status, price,
+Consultation-facilitation fee
+Payment - User, status, payment method
+Support - contact form
+Notification - product, delivery, marketing, wishlist
