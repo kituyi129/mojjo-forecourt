@@ -1,17 +1,18 @@
 import React from "react";
-import ProductsCode from "./components/ProductCode.jsx"
+import ProductList from "./pages/ProductsList";
+
 
 function App() {
-  return <>
-  
-    <div>
-  <ProductsCode name="bluesky" site= "Lodwar" price ={100000}></ProductsCode>
-</div>
-</>
+
+  return {
+    <ProductList />
   }
   
-
-
+}
 
 export default App;
+  
+
+
+
 

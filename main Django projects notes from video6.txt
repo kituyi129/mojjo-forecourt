@@ -48,6 +48,14 @@ How views.py Connects to Your Project
 3. views.py: Uses the models and serializers to handle GET, POST, PUT, and DELETE requests.
 4. urls.py: Maps a URL path (like /api/products/) to a specific view function or class.
 	
+it defines api 
+N/B for pictures be using .webp extenstion when downloading
+
+Django views part-2:
+learn djando csrf token(cross site reference token)
+explanations on serializers
+
+Django views part-3:
 
 
  

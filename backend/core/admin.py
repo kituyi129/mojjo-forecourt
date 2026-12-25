@@ -17,9 +17,9 @@ class CustomerUserAdmin(UserAdmin):
 
 #=========================vendor=======================
 class VendorAdmin(admin.ModelAdmin):
-    list_display = ("shop_name", "user", "is_approved")
+    list_display = ("company_name", "user", "is_approved")
     list_filter = ("is_approved",)
-    search_fields = ("shop_name",)
+    search_fields = ("company_name",)
 
 #=========================CATEGORY=======================
 class CategoryAdmin(admin.ModelAdmin):
@@ -28,10 +28,10 @@ class CategoryAdmin(admin.ModelAdmin):
 
 #=========================PRODUCT=======================
 class ProductAdmin(admin.ModelAdmin):
-    list_display = ("title", "price", "stock", "is_active")
+    list_display = ("station_name", "price", "stock", "is_active")
     list_filter = ("vendor","is_active")
     search_fields = ("title",)
-    prepopulated_fields = {"slug": ("title",)}
+    prepopulated_fields = {"slug": ("station_name",)}
 
 #=========================CART=======================
 class CartItemInline(admin.TabularInline):

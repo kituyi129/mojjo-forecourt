@@ -8,7 +8,7 @@ from .models import (
 class productSerializer(serializers.ModelSerializer):
     class Meta:
         model = Products
-        fields = ("id", "Title", "Slug", "image", "Description", "Price", "Stock", "is_active",
+        fields = ("id", "Station_name", "Slug", "image", "Description", "Price", "Stock", "is_active",
                      "created_at", "updated_at")
         
 class UserSerializer(serializers.ModelSerializer):
@@ -36,7 +36,7 @@ class VendorSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Vendor
-        fields = ["id", "username", "shop_name", "description", "logo", "is_approved"]
+        fields = ["id", "username", "company_name", "description", "logo", "is_approved"]
         read_only_fields = ["is_approved"]
 
 
@@ -53,7 +53,7 @@ class ProductSerializer(serializers.ModelSerializer):
     class Meta:
         model = Products
         fields = ["id", "vendor", "vendor_name", "category", "category_name",
-                  "title", "image", "slug", "description", "price", "stock", "is_active"]
+                  "station_name", "image", "slug", "description", "price", "stock", "is_active"]
         read_only_fields = ["vendor"]  # set from the logged-in vendor in the view
 
 class CartItemSerializer(serializers.ModelSerializer):

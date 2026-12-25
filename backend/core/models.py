@@ -18,14 +18,14 @@ class User(AbstractUser):
 #===================VENDOR=======================#
 class Vendor(models.Model):
     user =models.OneToOneField(User, on_delete = models.CASCADE)
-    shop_name =models.CharField(max_length=100)
-    shop_description =models.TextField(blank =True)
+    company_name =models.CharField(max_length=100)
+    company_description =models.TextField(blank =True)
     logo =models.ImageField(upload_to="vendor/logos", blank=True, null =True)
     is_approved =models.BooleanField(default=False)
 
 
-def __str__(self):
-    return self.shop_name
+    def __str__(self):
+        return self.company_name
 
 class Category(models.Model):
     name = models.CharField(max_length=100)
@@ -39,7 +39,7 @@ class Category(models.Model):
 class Products(models.Model):
     vendor = models.ForeignKey(Vendor, on_delete=models.CASCADE, null=True,blank=True)
     category = models.ForeignKey(Category, on_delete=models.SET_NULL, null=True, blank=True)
-    title=models.CharField(max_length=200)
+    station_name=models.CharField(max_length=200)
     slug=models.SlugField(unique= True, blank=False)
     image=models.ImageField("products", blank=True, unique=False)
     description = models.TextField(blank=True)
@@ -51,7 +51,7 @@ class Products(models.Model):
    
    
     def __str__(self):
-        return f"{self.title} - Stocks:-{self.title}"
+        return f"{self.station_name} - Stocks:-{self.station_name}"
     
     
 class Cart(models.Model):
@@ -66,7 +66,7 @@ class CartItem(models.Model):
     quantity = models.PositiveIntegerField(default=1)
 
     def __str__(self):
-        return f"{self.quantity} x {self.product.title}"
+        return f"{self.quantity} x {self.product.station_name}"
 
 class Order(models.Model):
     STATUS_CHOICES = [
